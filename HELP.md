@@ -152,3 +152,12 @@ In the phone and web apps, Settings → Appearance changes how MyKey looks.
 
 - **Bringing passwords in:** export a CSV file from your browser (Chrome, Edge, Firefox and others) or another password app, then import it in MyKey. The file is read on this device only — it is never uploaded. Delete the CSV file when you finish: until you open it in MyKey, it is not protected.
 - **Taking passwords out:** the safe way is a backup package (above) — it stays scrambled. MyKey can also export a readable CSV file, but only after a warning and a deliberate confirmation, because anyone who gets that file can read every password in it. Guard it, and delete it as soon as you have used it.
+
+## If something goes wrong
+
+MyKey is built to leave evidence when it fails, so we can fix the real cause instead of guessing.
+
+- **What MyKey records:** its own working notes — the app version, your device and system version, what the app was doing in its own terms, and a crash record if the app ever stops suddenly. These are facts about the app only.
+- **What it never records:** your passwords, your vault contents, the names of your entries, or anything you typed into the vault. The troubleshooting record cannot open your vault and says nothing about what is inside it.
+- **Sending it to us:** the diagnostics screen's "Send to developer" gathers those notes into one bundle and hands it to your own email or share app, addressed to info@aimlds.org. Nothing is sent until you press send in that app. MyKey does not connect to the internet to send it, and it never sends anything on its own.
+- **When it arrives:** the diagnostics bundle comes with the December 2026 updates — desktop in the 10 December build, phone and web in the 17 December build. In earlier builds, if something goes wrong, email info@aimlds.org with your app version, your device, and what happened — that reaches the same developers.
